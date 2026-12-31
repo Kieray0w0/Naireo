@@ -1,0 +1,27 @@
+# This checkout shares its parent directory with unrelated local work.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CheeseRun/
+!/CheeseTools/
+!/fallen_pose_2609_probe/
+
+**/.godot/
+**/__pycache__/
+*.pyc
+*.log
+/CheeseRun/build/
+/CheeseRun/exports/
+/CheeseRun/.env*
+/CheeseRun/.godot_credentials
+/CheeseRun/6f066f1c8f0e32561c211db4a62d6c3f.mp4
+/CheeseRun/naishuku.GIF
+
+# Keep development scripts. Downloaded tools, captures and measurements are local.
+/CheeseTools/*
+!/CheeseTools/*.py
+!/CheeseTools/*.gd
+/fallen_pose_2609_probe/*
+!/fallen_pose_2609_probe/*.py
+!/fallen_pose_2609_probe/*.gd

@@ -1,0 +1,18 @@
+config_version=5
+
+[application]
+config/name="奶鼠滚奶利奥"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/小鼠滚奥利奥 · 面包房晨班"
+config/icon="res://icon.png"
+config/windows_native_icon="res://icon.ico"
+run/main_scene="res://Bakery.tscn"
+
+[display]
+window/size/viewport_width=1152
+window/size/viewport_height=648
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.73, 0.86, 0.87, 1)
